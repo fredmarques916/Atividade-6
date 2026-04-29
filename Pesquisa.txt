@@ -1,0 +1,17 @@
+1) O que é Bootstrap: Bootstrap é um framework front-end que facilita a criação de sites modernos e responsivos. Ele fornece classes prontas, permitindo criar layouts bonitos sem precisar escrever muito código do zero.
+
+2) Diferença entre CSS puro e Bootstrap: CSS puro: você escreve todos os seletores e estilos manualmente. Bootstrap: já possui estilos prontos; você apenas aplica classes como btn, container, row.
+
+3) Vantagens de utilizar Bootstrap: Desenvolvimento mais rápido; Layout responsivo automático; Padronização visual; Componentes prontos (botões, menus, cards); Fácil de usar mesmo para iniciantes.
+
+4) O que é uma página responsiva: É uma página que se adapta a diferentes tamanhos de tela (celular, tablet, computador), mantendo boa aparência e usabilidade.
+
+5) 5 classes do Bootstrap e suas funções:
+container → centraliza e organiza o conteúdo
+row → cria uma linha no sistema de grid
+col → divide o espaço em colunas
+btn → estiliza botões
+card → cria caixas organizadas com conteúdo
+navbar → cria menus de navegação
+text-center → centraliza texto
+bg-dark → aplica fundo escuro
